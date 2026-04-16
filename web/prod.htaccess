@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/wp/
+RewriteRule ^(.*)$ /wp/$1 [L]

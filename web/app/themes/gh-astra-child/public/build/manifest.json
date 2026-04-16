@@ -1,0 +1,69 @@
+{
+  "editor.deps.json": {
+    "file": "assets/editor.deps-DxpY22xl.json",
+    "src": "editor.deps.json"
+  },
+  "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff": {
+    "file": "assets/bootstrap-icons-BeopsB42.woff",
+    "src": "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff"
+  },
+  "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2": {
+    "file": "assets/bootstrap-icons-mSm7cUeB.woff2",
+    "src": "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2"
+  },
+  "resources/css/app.scss": {
+    "file": "assets/app-DUICkXnx.css",
+    "src": "resources/css/app.scss",
+    "isEntry": true
+  },
+  "resources/css/editor.css": {
+    "file": "assets/editor-l0sNRNKZ.js",
+    "name": "editor",
+    "src": "resources/css/editor.css",
+    "isEntry": true
+  },
+  "resources/images/bg-footer.jpg": {
+    "file": "assets/bg-footer-BP6ZHQE7.jpg",
+    "src": "resources/images/bg-footer.jpg"
+  },
+  "resources/images/logo-full.png": {
+    "file": "assets/logo-full-D-XdE91h.png",
+    "src": "resources/images/logo-full.png"
+  },
+  "resources/images/logo-sm.png": {
+    "file": "assets/logo-sm-DUwOlvnj.png",
+    "src": "resources/images/logo-sm.png"
+  },
+  "resources/images/pic1.png": {
+    "file": "assets/pic1-DB9ewkJq.png",
+    "src": "resources/images/pic1.png"
+  },
+  "resources/images/pic2.png": {
+    "file": "assets/pic2-CYkUSeCY.png",
+    "src": "resources/images/pic2.png"
+  },
+  "resources/images/pic3.png": {
+    "file": "assets/pic3-CtyrTlEW.png",
+    "src": "resources/images/pic3.png"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-B8Gy4T1o.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "css": [
+      "assets/app-5Q1RFLgj.css"
+    ],
+    "assets": [
+      "assets/bootstrap-icons-mSm7cUeB.woff2",
+      "assets/bootstrap-icons-BeopsB42.woff",
+      "assets/bg-footer-BP6ZHQE7.jpg"
+    ]
+  },
+  "resources/js/editor.js": {
+    "file": "assets/editor-B3sbiZO3.js",
+    "name": "editor",
+    "src": "resources/js/editor.js",
+    "isEntry": true
+  }
+}
